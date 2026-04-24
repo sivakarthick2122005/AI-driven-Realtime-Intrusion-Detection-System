@@ -1,0 +1,10 @@
+tensorflow
+pandas
+numpy
+scikit-learn
+scapy
+streamlit
+matplotlib
+seaborn
+cicflowmeter
+plotly
